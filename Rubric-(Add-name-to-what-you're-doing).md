@@ -13,7 +13,7 @@ Easy to navigate and find relevant parts
 
 10pts Gameplay synopsis ______
 
-10pts Audience/Platform/Marketing Evan (theDumb12)
+10pts Audience/Platform/Marketing **Evan (theDumb12)**
 
 20pts Gameplay section ______
 
