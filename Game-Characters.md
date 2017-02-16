@@ -1,0 +1,1 @@
+This is the Game Characters page. Yay.
