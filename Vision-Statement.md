@@ -1,29 +1,18 @@
-V I S I O N S T A T E M E N T
+# Vision Statement
+This game is cool.
 
-I
+# Logline
+A side-scroller shooter where you can teleport to the position of the last enemy you destroyed.
 
-S
+# Game Synopsis
+## Uniqueness
+It's unique.
 
-I
+## Mechanics
+It's mechanical.
 
-O
+## Setting
+It has a setting.
 
-N
-
-S
-
-T
-
-A
-
-T
-
-E
-
-M
-
-E
-
-N
-
-T
+## Look and feel
+It looks and feels.
