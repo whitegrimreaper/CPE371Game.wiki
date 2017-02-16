@@ -6,7 +6,7 @@ Our game uses the classic single player 2D side-scroller template, where the pla
 
 The control scheme table listed below illustrates the controls the player must input to produce the desired actions.
 
-![test](https://drive.google.com/open?id=0ByeabGDzCfUzS1lrSUVWTGtYajQ)
+[Control Scheme](https://drive.google.com/open?id=0ByeabGDzCfUzS1lrSUVWTGtYajQ)
 
 RJST man uses on screen walls, floors and ceilings to signify the bounds of the playable area. Other elements include buttons, doors and intractable objects such as "breakable" objects, denoted by a cracked or damaged visual texture. 
 
