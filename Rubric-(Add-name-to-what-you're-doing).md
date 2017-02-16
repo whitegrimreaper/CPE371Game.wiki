@@ -15,7 +15,7 @@ Easy to navigate and find relevant parts
 
 10pts Audience/Platform/Marketing **Evan (theDumb12)**
 
-20pts Gameplay section ______
+20pts Gameplay section ______ **Robert (robmath94)**
 
 15pts All required sections/depth of detail ______
 Important aspects of your game are well described
