@@ -1,1 +1,14 @@
-This is the Gameplay page. Yay.
+The current name of our game, RJST man, is derived from the core features of the playable character. The primary controls include running, jumping, shooting and teleporting and using these controls in a variety of ways to maneuver through various levels. 
+
+Using these core mechanics, RJST man progresses through levels by moving to the end of the current stage, usually denoted by the right most side of the screen or the last accessible point on the screen. This often involves defeating enemies and solving puzzles using a combination of running, jumping shooting and teleporting.
+
+Our game uses the classic single player 2D side-scroller template, where the player is allowed to move left, right, up and down, by pressing the but is restricted to these movement controls only. These controls are paramount to playing the game as they are used in every level and in combination with the game's other controls. Shooting is the primary control for defeating enemies and interacting with objects in the game world. The player is allowed to shoot directly in front of them or directly above them. Projectiles follow a linear path and ignore any gravitational element. While still one of the game's core mechanics, teleporting is a limited feature, allowed only when an on-screen "portal" is in view, and usually only open for a limited duration of time. These controls can be used in conjunction with one another, allowing the player to shoot while moving, teleport while jumping, jump while shooting, etc.
+
+The control scheme table listed below illustrates the controls the player must input to produce the desired actions.
+
+
+RJST man uses on screen walls, floors and ceilings to signify the bounds of the playable area. Other elements include buttons, doors and intractable objects such as "breakable" objects, denoted by a cracked or damaged visual texture. 
+
+Enemies and damage causing surfaces determine much of how the player must traverse through each level. Enemies have a varying range of movement and ability to interact with RJST man depending on the enemy type. Some of the enemies include flying type enemies that can shoot projectiles at RJST man that the player must avoid, armored ground units that the player must attack from behind to cause damage, and brick type enemies that are impossible to damage and must be avoided entirely.  
+
+In addition to solving puzzles and defeating enemies, another key element in RJST man levels is the incorporation of a "boss battle" at the end of each level. After reaching the end of the level and initiating the boss battle, the player is not allowed to move on until the enemy boss is defeated. Each boss battle requires the player to use the core game controls  in a unique way to defeat each boss. Upon defeating the boss, the player is rewarded by unlocking accessibility to the next level.
